@@ -47,13 +47,13 @@ not-for: centering a div on the first try
 
 <!-- tool-calls:start -->
 ```text
-Dec 06  ● gh issue comment                            AgenticResourceRegistry#2028
-Dec 06  ● gh issue comment                            AgenticResourceRegistry#1989
-Dec 06  ● gh issue comment                            AgenticResourceRegistry#2026
-Dec 05  ● gh pr review --approve                      AgenticResourceRegistry#2241
-Nov 13  ● git push origin feat/cli-auto-sync          AgenticResourceRegistry ×5
-Nov 14  ● git push origin fix/insights-fidelity-cac…  Observal
-Nov 14  ● git push origin feat/cli-auto-sync          AgenticResourceRegistry
+Dec 06  ● gh pr review --approve  AgenticResourceRegistry#2231
+Dec 06  ● gh pr review --approve  AgenticResourceRegistry#2010
+Dec 06  ● gh pr review --approve  AgenticResourceRegistry#2028
+Dec 06  ● gh pr review --approve  AgenticResourceRegistry#1989
+Dec 06  ● gh pr review --approve  AgenticResourceRegistry#2181
+Dec 06  ● gh pr review --approve  AgenticResourceRegistry#2206
+Dec 06  ● gh pr review --approve  AgenticResourceRegistry#2026
 ```
 <!-- tool-calls:end -->
 
