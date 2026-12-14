@@ -47,13 +47,13 @@ not-for: centering a div on the first try
 
 <!-- tool-calls:start -->
 ```text
-Dec 13  ● gh pr create "docs: component tests are…"   gnuradio4#70
-Dec 13  ● gh issue comment                            gnuradio4#69
-Dec 13  ● Fork()                                      gnuradio4
-Dec 13  ● gh issue comment                            gnuradio4-core#279
-Dec 13  ● gh pr create "Block: drop override from…"   gnuradio4-core#279
-Dec 13  ● gh issue create "dev preset builds compo…"  gnuradio4#69
-Dec 13  ● Fork()                                      gnuradio4-core
+Dec 13  ● git switch -c docs-component-tests         gnuradio4
+Dec 13  ● git switch -c block-lifecycle-example-o…   gnuradio4-core
+Dec 13  ● gh pr create "docs: component tests are…"  gnuradio4#70
+Dec 13  ● gh issue comment                           gnuradio4#69
+Dec 13  ● Fork()                                     gnuradio4
+Dec 13  ● gh issue comment                           gnuradio4-core#279
+Dec 13  ● gh pr create "Block: drop override from…"  gnuradio4-core#279
 ```
 <!-- tool-calls:end -->
 
